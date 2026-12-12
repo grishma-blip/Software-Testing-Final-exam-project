@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ResearchHub Selenium POM Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Critical Scenarios(failed)" verbose="0">
+    <classes>
+      <class name="com.researchhub.tests.ResearchHubTests">
+        <methods>
+          <include name="tearDownSuite"/>
+          <include name="testValidLogin"/>
+          <include name="setupTest"/>
+          <include name="testEmptyFieldValidation"/>
+          <include name="testQuickLoginDemoRole"/>
+          <include name="tearDownTest"/>
+          <include name="testToggleDarkAndLightMode"/>
+          <include name="testUserLogoutFromDashboard"/>
+          <include name="setupSuite"/>
+          <include name="testSwitchBetweenSignInAndSignUp"/>
+        </methods>
+      </class> <!-- com.researchhub.tests.ResearchHubTests -->
+    </classes>
+  </test> <!-- Critical Scenarios(failed) -->
+</suite> <!-- Failed suite [ResearchHub Selenium POM Suite] -->
